@@ -5,6 +5,6 @@ esse projeto e experimental e que não vai ter continuação pois ele é um vibe
 todos os testes foram feitos com o moto g06 
 
 
-drive nome:Drive-gpu-core-Mali--main.zip
+drive nome:core-mali-v1.4-recompiled-gpu-so.zip
 
 código fonte: core-mali-v1.4-source.zip
