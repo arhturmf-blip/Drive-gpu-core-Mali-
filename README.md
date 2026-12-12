@@ -1,2 +1,2 @@
 # Drive-gpu-core-Mali-
-Um novo drive Mali 
+esse projeto e experimental e que não vai ter continuação pois ele é um vibecode então estou disponibilizando o código fonte e o drive 
